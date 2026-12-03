@@ -1,0 +1,29 @@
+# Rust
+target/
+**/*.rs.bk
+
+# Runtime captures, SQLite databases & local data
+data/
+*.pcap
+*.pcapng
+!tests/fixtures/*.pcap
+!tests/fixtures/*.pcapng
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Frontend
+ui/node_modules/
+ui/dist/
+ui/.vite/
+*.tsbuildinfo
+
+# Environment & IDE / OS
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

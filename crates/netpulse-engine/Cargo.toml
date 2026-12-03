@@ -1,0 +1,15 @@
+[package]
+name = "netpulse-engine"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+netpulse-capture = { path = "../netpulse-capture" }
+netpulse-parser = { path = "../netpulse-parser" }
+serde.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true

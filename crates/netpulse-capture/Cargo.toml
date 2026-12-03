@@ -1,0 +1,10 @@
+[package]
+name = "netpulse-capture"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+pcap.workspace = true
+serde.workspace = true

@@ -1,0 +1,10 @@
+[package]
+name = "netpulse-parser"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+netpulse-capture = { path = "../netpulse-capture" }
+serde.workspace = true
